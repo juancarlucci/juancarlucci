@@ -1,35 +1,23 @@
 # Juan Carlos Collins
 
-# Frontend Engineer | React • TypeScript • Next.js
+Frontend engineer and longtime teacher. I build web apps in React, TypeScript and Next.js, and I like explaining how they work, in docs and in workshops.
 
-Building scalable web applications with 7 years of professional experience. Former educator bringing unique perspective on user experience and interface design.
+## Recent work
 
-## 🚀 Recent Work
+- **[HealthFlow Friction Visualizer](https://github.com/juancarlucci/healthflow-friction-visualizer)**: an interactive tool that shows where new users get stuck during onboarding to a healthcare product, built from my own UX research. Next.js, TypeScript, Tailwind CSS, shadcn/ui. [Live demo](https://healthflow-friction-visualizer.vercel.app)
+- **[UX research for a healthcare SaaS](https://github.com/juancarlucci/ux-research-healthcare-saas)**: the learning design and developer experience research behind HealthFlow, on patient portal and practitioner onboarding.
+- **[Accessibly Yours](https://github.com/juancarlucci/accessibly-yours)**: runs live pa11y and Lighthouse accessibility audits. React and Next.js.
+- **[Energy Grid Dashboard](https://github.com/juancarlucci/energy-grid)**: shows live node voltage updates with Chart.js. React, GraphQL with Apollo Client, Vite, Tailwind CSS.
+- **[urban-visualizer](https://github.com/juancarlucci/urban-visualizer)**: a personal project that maps the routes students take on New York's transit system to get to their high schools. TypeScript.
 
-**HealthFlow Friction Visualizer** - Interactive data visualization tool  
-Built with Next.js 14, TypeScript, React, shadcn/ui, Tailwind CSS  
-[Live Demo](https://healthflow-friction-visualizer.vercel.app) | [Code](https://github.com/juancarlucci/healthflow-friction-visualizer)
+## What I work with
 
-**Portfolio Projects** - Frontend engineering and data visualization  
-React, Vue.js, D3.js, Three.js applications
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Vue.js
+- **Styling:** Tailwind CSS, Sass, responsive design
+- **Maps and data visualization:** Leaflet, D3.js, Three.js, Chart.js
+- **Also:** Git, REST APIs, GraphQL, Storybook, Figma, accessibility (WCAG)
 
-## 💻 Technical Skills
-
-**Frontend:** React, Next.js, Vue.js, TypeScript, JavaScript (ES6+)  
-**Styling:** Tailwind CSS, SASS/SCSS, CSS-in-JS, Responsive Design  
-**Data Visualization:** D3.js, Three.js, Leaflet.js, Canvas  
-**Tools:** Git, GraphQL, REST APIs, Storybook, Figma  
-**Performance:** Code-splitting, lazy loading, accessibility (WCAG)
-
-## 🎯 What Makes Me Different
-
-15 years teaching experience means I build interfaces that reduce cognitive load and accelerate user understanding. Every component should make someone feel more capable, not less.
-
-## 📫 Connect
+## Contact
 
 - [LinkedIn](https://linkedin.com/in/juancarloscollins)
 - [Portfolio](https://www.juancarloscollins.com/)
-
----
-
-*Most Learning Designers don't code. Most engineers don't teach. I do both.*
